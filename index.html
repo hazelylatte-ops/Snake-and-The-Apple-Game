@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Snake Game | Ular Klasik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 SNAKE GAME</h1>
+            <p>Makan makanan, jangan tabrak tubuh sendiri!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="score-box">
+                <span class="label">🎯 SKOR</span>
+                <span class="value" id="score">0</span>
+            </div>
+            <div class="score-box">
+                <span class="label">🏆 HIGH SCORE</span>
+                <span class="value" id="highScore">0</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+        </div>
+
+        <div class="controls">
+            <div class="direction-buttons">
+                <button class="dir-btn" data-dir="UP">⬆️</button>
+                <div class="middle-row">
+                    <button class="dir-btn" data-dir="LEFT">⬅️</button>
+                    <button class="dir-btn" data-dir="DOWN">⬇️</button>
+                    <button class="dir-btn" data-dir="RIGHT">➡️</button>
+                </div>
+            </div>
+            
+            <div class="settings-row">
+                <div class="difficulty-selector">
+                    <label>📏 Ukuran Grid:</label>
+                    <select id="gridSizeSelect">
+                        <option value="15">🐣 Mudah</option>
+                        <option value="20" selected>😊 Normal</option>
+                        <option value="25">🔥 Sulit</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="action-btn" id="startBtn">🎮 MULAI GAME</button>
+            </div>
+            
+            <div class="speed-control">
+                <label>🐍 Kecepatan Ular: </label>
+                <input type="range" id="speedSlider" min="60" max="250" value="150" step="10">
+                <span id="speedValue">Normal</span>
+            </div>
+        </div>
+
+        <div class="game-status" id="gameStatus">
+            Tekan tombol MULAI GAME untuk bermain!
+        </div>
+
+        <div class="instructions">
+            <p>⌨️ Gunakan arrow keys (⬆️ ⬇️ ⬅️ ➡️) atau tombol di layar</p>
+            <p>🐍 Makan makanan 🍎 untuk menambah panjang dan skor!</p>
+            <p>📏 Pilih ukuran grid sesuai level kemampuanmu!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
